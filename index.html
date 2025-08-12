@@ -34,6 +34,33 @@
         .last{
             font-size: x-large;
         }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+            .education-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            button {
+                margin: 5px;
+                font-size: 0.9rem;
+            }
+        }
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.2rem;
+            }
+            .last {
+                font-size: 1rem;
+            }
+            header {
+                padding: 10px;
+            }
+            button {
+                padding: 8px 12px;
+            }
         footer{
             text-align: center;
             color: white;
@@ -101,4 +128,5 @@
         <h2>@2025PORTFOLIO</h2>
     </footer>
 </body>
+
 </html>
